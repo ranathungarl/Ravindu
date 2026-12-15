@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ravindu Ranathunga | Food & Nutrition Researcher</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+body { background:#fff; color:#222; line-height:1.7; }
+a { color:#2563eb; text-decoration:none; }
+a:hover { text-decoration:underline; }
+header { border-bottom:1px solid #eee; position:sticky; top:0; background:#fff; }
+nav { max-width:1000px; margin:auto; display:flex; justify-content:space-between; align-items:center; padding:16px 20px; }
+nav b { font-size:19px; }
+nav div a { margin-left:22px; color:#333; font-size:15px; }
+.container { max-width:1000px; margin:auto; padding:40px 20px; }
+.hero { display:flex; gap:40px; align-items:flex-start; flex-wrap:wrap; }
+.hero-text { flex:1; min-width:280px; }
+.hero-text h1 { font-size:38px; line-height:1.2; margin-bottom:10px; }
+.hero-text h2 { font-size:18px; font-weight:500; color:#555; margin-bottom:18px; }
+.avatar { width:210px; height:210px; background:#1e3a5f; color:#fff; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:58px; font-weight:700; flex-shrink:0; }
+h3 { font-size:24px; margin:42px 0 14px; padding-bottom:8px; border-bottom:2px solid #eee; }
+.card { border:1px solid #eee; border-radius:12px; padding:20px; margin-bottom:16px; }
+.card b { font-size:17px; }
+.card p { color:#555; margin-top:6px; font-size:15px; }
+.tag { display:inline-block; background:#eef2ff; color:#3730a3; padding:3px 10px; border-radius:20px; font-size:12px; margin:8px 4px 0 0; }
+ul { margin-left:20px; color:#444; }
+li { margin-bottom:8px; }
+footer { border-top:1px solid #eee; text-align:center; padding:22px; color:#888; font-size:14px; margin-top:20px; }
+.btn { display:inline-block; background:#111; color:#fff !important; padding:10px 18px; border-radius:8px; margin-top:16px; }
+@media(max-width:600px){ .hero{flex-direction:column-reverse;} .avatar{width:150px;height:150px;font-size:42px;} }
+</style>
+</head>
+<body>
+
+<header>
+<nav>
+<b>Ravindu Ranathunga</b>
+<div><a href="#">Home</a><a href="#research">Research</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
+</nav>
+</header>
+
+<div class="container">
+<div class="hero">
+<div class="hero-text">
+<h1>Ravindu Ranathunga</h1>
+<h2>MSc Food and Nutrition Candidate<br>Postgraduate Institute of Agriculture, University of Peradeniya</h2>
+<p>I am an MSc candidate in Food and Nutrition at PGIA, University of Peradeniya. My research focuses on community nutrition, healthy diets, functional foods, and agrifood systems in Sri Lanka.</p>
+<p>I am interested in how evidence-based nutrition, food science, and digital health tools can improve health outcomes for older adults, mothers, and rural communities.</p>
+<a class="btn" href="https://github.com/ranathungarl" target="_blank">View GitHub →</a>
+</div>
+<div class="avatar">RR</div>
+</div>
+
+<h3 id="research">Research</h3>
+
+<div class="card">
+<b>EverWell60+ – Digital Health and Nutrition Self-Management</b>
+<p>A digital health and nutrition self-management system for older adults (60+), designed to support healthy ageing through personalised nutrition guidance, self-monitoring, and behaviour change.</p>
+<span class="tag">Community Nutrition</span><span class="tag">Digital Health</span><span class="tag">Healthy Ageing</span><span class="tag">ADDIE</span>
+</div>
+
+<div class="card">
+<b>Lactation Support Smoothie – Functional Food Development</b>
+<p>Development of a functional smoothie to support lactating mothers, focusing on nutrient density, cultural acceptability, affordability, and sensory quality.</p>
+<span class="tag">Functional Foods</span><span class="tag">Product Development</span><span class="tag">Maternal Nutrition</span>
+</div>
+
+<div class="card">
+<b>Healthy Diets & Agrifood Systems in Sri Lanka</b>
+<p>Exploring dietary patterns, food environments, and sustainable agrifood systems to promote healthy diets and food security.</p>
+<span class="tag">Food Systems</span><span class="tag">Public Health Nutrition</span>
+</div>
+
+<h3>Publications & Presentations</h3>
+<ul>
+<li><b>Research in progress</b> – EverWell60+ and Lactation Support Smoothie projects. Publications coming soon.</li>
+<li>Poster / presentation materials will be updated here.</li>
+</ul>
+
+<h3 id="experience">Education & Experience</h3>
+<ul>
+<li><b>MSc in Food and Nutrition</b> – Postgraduate Institute of Agriculture, University of Peradeniya (In Progress)</li>
+<li><b>BSc (Hons) in Food Science & Technology</b></li>
+<li><b>Research interests:</b> Community Nutrition, Functional Foods, Healthy Diets, Food Science & Technology, Digital Health</li>
+<li><b>Tools:</b> SPSS, MS Excel, Food Product Development, Sensory Evaluation</li>
+</ul>
+
+<h3>Awards & Activities</h3>
+<ul>
+<li>Active researcher in community nutrition and functional food projects</li>
+<li>Member of academic and research communities at University of Peradeniya</li>
+</ul>
+
+<h3 id="contact">Contact</h3>
+<p>📍 Peradeniya, Sri Lanka<br>
+🔗 GitHub: <a href="https://github.com/ranathungarl" target="_blank">github.com/ranathungarl</a><br>
+💼 LinkedIn: Add your LinkedIn link here<br>
+✉️ Email: Add your email here</p>
+</div>
+
+<footer>© 2026 Ravindu Ranathunga • Built with GitHub Pages</footer>
+</body>
+</html> 
